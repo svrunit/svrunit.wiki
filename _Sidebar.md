@@ -17,5 +17,6 @@ SVRUnit
 ## Assertions
 - [Command](Command)
 - [File Exists](File-Exists)
+- [File Content](File-Content)
 - [PHP Ini](PHP-Ini)
 - [PHP Modules](PHP-Modules)
