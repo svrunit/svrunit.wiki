@@ -1,4 +1,8 @@
 
+
+[<img src="https://raw.githubusercontent.com/wiki/boxblinkracer/svrunit/assets/test-result.png">]()
+
+
 ## Installation
 
 ```
