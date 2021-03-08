@@ -13,10 +13,6 @@ SVRUnit
 ## Configuration
 - [XML Configuration](XML-Configuration)
 
-## Test Runners
-- [Docker Runner](Docker-Runner)
-- [Local Runner](Local-Runner)
-
 ## Assertions
 - [Command](Command)
 - [Directory Exists](Directory-Exists)
