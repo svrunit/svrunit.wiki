@@ -7,3 +7,10 @@ commands:
     command: "php -v"
     expected: "with Xdebug v3.0.3"
 ```
+
+```
+commands:
+  - name: "Test ABC is not visible"
+    command: "php -v"
+    not_expected: "abc"
+```
