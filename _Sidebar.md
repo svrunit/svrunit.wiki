@@ -19,7 +19,10 @@ SVRUnit
 
 ## Assertions
 - [Command](Command)
+- [Directory Exists](Directory-Exists)
 - [File Exists](File-Exists)
+- [File Not Exists](File-Not-Exists)
 - [File Content](File-Content)
+- [File Permissions](File-Permissions)
 - [PHP Ini](PHP-Ini)
 - [PHP Modules](PHP-Modules)
