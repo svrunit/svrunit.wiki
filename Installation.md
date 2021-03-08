@@ -3,7 +3,7 @@
 Get the PHAR file directly from our downloads page by running this command:
 
 ```
-curl -O http://www.svrunit.com/downloads/svrunit.zip
+curl -O https://www.svrunit.com/downloads/svrunit.zip
 unzip -o svrunit.zip
 rm -f svrunit.zip
 ```
