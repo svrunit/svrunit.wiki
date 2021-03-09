@@ -12,5 +12,5 @@ rm -f svrunit.zip
 Afterwards it can already be used with the following command
 
 ```
-php svrunit.phar
+php svrunit.phar --configuration=./svrunit.xml
 ```
