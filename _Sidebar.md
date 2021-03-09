@@ -1,4 +1,4 @@
-[<img src="https://raw.githubusercontent.com/wiki/boxblinkracer/svrunit/assets/logo.png">]()
+[<img src="https://raw.githubusercontent.com/wiki/svrunit/svrunit/assets/logo.png">]()
 
 
 SVRUnit

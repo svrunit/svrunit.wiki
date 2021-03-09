@@ -1,4 +1,4 @@
-[<img src="https://raw.githubusercontent.com/wiki/boxblinkracer/svrunit/assets/logo.png">]()
+[<img src="https://raw.githubusercontent.com/wiki/svrunit/svrunit/assets/logo.png">]()
 
 
 Welcome to SVRUnit - Your Server Testing Framework!
@@ -13,7 +13,7 @@ SVRUnit allows you to configure different test that you can run against your ser
 
 Why not just testing all these different Xdebug versions of your Docker images!?
 
-[<img src="https://raw.githubusercontent.com/wiki/boxblinkracer/svrunit/assets/test-result.png">]()
+[<img src="https://raw.githubusercontent.com/wiki/svrunit/svrunit/assets/test-result.png">]()
 
 ## Installation
 
@@ -27,10 +27,10 @@ rm -f svrunit.zip
 
 ## Configuration
 
-The whole configuration is done using a XML file. 
+The whole configuration is done using a XML file.
 You can create different test suites with different settings and even share tests across all of your suites.
 
-Every test suite has the information where it will be run. 
+Every test suite has the information where it will be run.
 Either on your local machine, or in a Docker image that will be spawned automatically for you.
 
 ## Assertions
